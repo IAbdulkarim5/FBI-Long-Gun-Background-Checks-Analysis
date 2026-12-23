@@ -130,6 +130,10 @@ After calculating background checks per 1,000 residents, South Dakota ranked fir
 | Jupyter Notebook | Interactive analysis and documentation |
 | Visual Studio Code | Development environment |
 
+### Acknowledgment
+
+This project reflects my own learning, effort, and analytical work. ChatGPT was used as a learning and guidance tool, providing occasional coding assistance and helping refine, organize, and improve the clarity of the written report.
+
 
 ## How to Run
 
